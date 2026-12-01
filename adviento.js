@@ -8,7 +8,7 @@ const STORAGE_KEY = 'adviento2026-dias-abiertos';
 
 /* =================================
    CONTENIDO DE LAS 31 SORPRESAS
-   EDITA TÍTULO, TEXTO E IMAGEN
+   EDITA TÍTULO, TEXTO, IMAGEN Y CANCIÓN
 
    TÍTULO Y TEXTO ADMITEN HTML:
    <p>, <br>, <i>, <b>, <u>, etc.
@@ -20,14 +20,15 @@ const surprises = [
         title: "<i>Deseo</i>",
         text: `
             <p>Para comenzar con este calendario, <b>deseo que todos los días contigo sean bonitos</b>. Y que, los días que no sean los mejores, <i>me sigas llamando amor</i>.</p>
+
             <p>Doy por iniciado este calendario de adviento pidiéndote que leas el poema <i>Te quiero</i>, de Mario Benedetti. En especial, te dedico el siguiente fragmento:</p>
+
             <p>
             <i>Si te quiero es porque sos<br>
-            <i>mi amor mi cómplice y todo</i><br>
-            <i>y en la calle codo a codo</i><br>
-            <i>somos mucho más que dos.</i>
+            mi amor mi cómplice y todo<br>
+            y en la calle codo a codo<br>
+            somos mucho más que dos.</i>
             </p>
-
         `,
         image: "imagenes/dia-01.jpg"
     },
@@ -37,7 +38,8 @@ const surprises = [
         text: `
             <p>Aquí va el texto de la segunda sorpresa.</p>
         `,
-        image: "imagenes/dia-02.jpg"
+        image: "",
+        song: "https://www.youtube.com/embed/iuiepR7HkM4"
     },
     {
         day: 3,
@@ -62,7 +64,7 @@ const surprises = [
             <p>Aquí va el texto de la quinta sorpresa.</p>
         `,
         image: "imagenes/dia-05.jpg"
-        },
+    },
     {
         day: 6,
         title: "Día 6",
@@ -148,6 +150,7 @@ const surprises = [
         title: "<i>Primera de las que faltaban</i>",
         text: `
             <p>Este día se cumple un mes de nuestra primera salida, amor. De la primera vez de muchas cosas. Del primer beso. Del primer abrazo, de la primera plática. Ese día empezé a saber de tu compañía, desde ese día ha sido un verdadero placer y privilegio tenerte siempre a mi lado.</p>
+
             <p>No está de más recordar que ese día comenzé a saber de ti y al mismo tiempo pude ver al amor a los ojos. Te amo con todos mis lunares, amorcito. Así mismo, amo tus lunares. Desde ese día he comenzado a contarlos. Voy perdiendo el número.</p>
         `,
         image: "imagenes/16-nov.jpg"
@@ -189,9 +192,10 @@ const surprises = [
         title: "<i>Segunda salida</i>",
         text: `
             <p>Hoy se cumple exactamente un mes de nuestra primera salida. Del día en que caminamos en la noche, nos tomamos, nos abrazamos, compartimos tiempo, lugares, besos de azúcar, el deseo en común de un golden, como tu lo expresaste. Ese día todos nos veían raro, a mí me importaba más amarnos.</p>
+
             <p>Hoy te pido que escuches <i>Loco (Tu forma de ser)</i>, de los Auténticos decadentes. Que a mí sí me volvió loco tu forma de ser.</p>
+
             <p>Aquí la foto, porque nunca estará de más recordar los inicios de esto llamado amor:</p>
-            
         `,
         image: "imagenes/21-nov.jpg"
     },
@@ -596,18 +600,43 @@ function renderSurprise() {
     document.getElementById('surpriseKicker').textContent =
         `DICIEMBRE 2026 · DÍA ${day}`;
 
-    /* AHORA EL TÍTULO ADMITE HTML */
+    /* TÍTULO Y TEXTO ADMITEN HTML */
+
     document.getElementById('surpriseTitle').innerHTML =
         entry.title;
 
-    /* AHORA EL TEXTO ADMITE HTML */
     document.getElementById('surpriseText').innerHTML =
         entry.text;
 
+
+    /* ==========================
+       IMAGEN O REPRODUCTOR
+    ========================== */
+
     const img = document.getElementById('surpriseImage');
     const placeholder = document.getElementById('imagePlaceholder');
+    const imageFrame = document.getElementById('imageFrame');
+
+    const songPlayer = document.getElementById('songPlayer');
+    const songIframe = document.getElementById('songIframe');
+
+
+    /* MOSTRAR CANCIÓN SI EXISTE */
+
+    if (entry.song) {
+        songPlayer.hidden = false;
+        songIframe.src = entry.song;
+    } else {
+        songPlayer.hidden = true;
+        songIframe.src = '';
+    }
+
+
+    /* MOSTRAR IMAGEN SI EXISTE */
 
     if (entry.image) {
+        imageFrame.style.display = 'block';
+
         img.src = entry.image;
 
         img.onload = () => {
@@ -619,7 +648,18 @@ function renderSurprise() {
             img.classList.remove('visible');
             placeholder.style.display = 'block';
         };
+
+    } else {
+        imageFrame.style.display = 'none';
+
+        img.src = '';
+        img.classList.remove('visible');
+
+        placeholder.style.display = 'none';
     }
+
+
+    /* VISTA PREVIA DEL CREADOR */
 
     if (creator) {
         document.getElementById('creatorNote').hidden = false;
