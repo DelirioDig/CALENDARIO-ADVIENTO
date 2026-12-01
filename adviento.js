@@ -34,7 +34,7 @@ const surprises = [
     },
     {
         day: 2,
-        title: "Día 2",
+        title: "Oye mi amor",
         text: `
             <p>Para hoy: escucha <i>Oye mi amor</i>. Por tú eres todo lo que quiero y todo lo que he soñado.</p>
             <p>Si lees esto por la mañana que tengas un hermoso días.</p>
