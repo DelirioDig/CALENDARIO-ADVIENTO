@@ -36,7 +36,9 @@ const surprises = [
         day: 2,
         title: "Día 2",
         text: `
-            <p>Aquí va el texto de la segunda sorpresa.</p>
+            <p>Para hoy: escucha <i>Oye mi amor</i>. Por tú eres todo lo que quiero y todo lo que he soñado.</p>
+            <p>Si lees esto por la mañana que tengas un hermoso días.</p>
+            <p>Si esto toca tus ojos hermosos por la noche, espero con el alma que tu día haya sido increíble.</p>
         `,
         image: "",
         song: "https://www.youtube.com/embed/iuiepR7HkM4"
