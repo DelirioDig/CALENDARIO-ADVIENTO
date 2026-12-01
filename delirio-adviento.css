@@ -117,3 +117,42 @@
         transform: translateY(0);
     }
 }
+
+/* =================================
+   REPRODUCTOR DE YOUTUBE
+================================= */
+
+.song-player {
+    width: 100%;
+    max-width: 600px;
+    margin: 30px auto;
+    overflow: hidden;
+    border-radius: 12px;
+}
+
+.song-player iframe {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    height: auto;
+    border: none;
+    border-radius: 12px;
+}
+
+.song-player[hidden] {
+    display: none !important;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 600px) {
+    .song-player {
+        width: 100%;
+        margin: 22px auto;
+        border-radius: 8px;
+    }
+
+    .song-player iframe {
+        border-radius: 8px;
+    }
+}
