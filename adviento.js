@@ -264,9 +264,12 @@ const surprises = [
     },
     {
         day: 30,
-        title: "Día 30",
+        title: "Te amo",
         text: `
-            <p>Aquí va el texto de la sorpresa del día 30.</p>
+            <p>Holaaaaa, mi niño. Espero que cuando leas esto tus ojitos ya hayn sido tocados en su totalidad por el cielo. Este calendario no lo terminé de escribir, puesto que fui un culero contigo, fui una malana persona y no supe valorar el gran niño que eres. Sabes que te amo con todo mi amor y con todas mis pestañas. Sabes que te amo en las mañanas, tardes, noches, en las madrugadas, en las puestas de sol, en los amaneceres. Debes saber que te amo cada hora del día, cada minuto de mis días.</p>
+            <p>Hay que aclarar que esto lo escribo sobrio. La borrachera ya se fue a esta hora: 10:57 p. m. del 29/12/2026. No solo te amo cuando hay alcohol en mi cuerpo, te extraño a todas horas, y a todas horas te adoro. A todas horas me nace el deseo de desierte lo mucho que eres para mí y las ganas que tengo de que arreglemos por fin todo.</p>
+            <p>El 2027 ya está a horas de llegas, quiero que ese sea nuestro año, de nadie más que nuestro, ese y todos los años que tú quieras, no soportaría quedarme sin ti una vez más. No es una obsesión en la que habitas la que ronda por mi mente, es amor, es un amor muy complejo y hermoso a la ves. Tú eres amor, quiero que seas mi amor, mío y nunca de nadie más.</p>
+            <p>TE AMOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO OSVAAAAAAA, TE AMO CON TODA MI ALMA NIÑOOOO DE MI CIELO, NIÑO DE MIS OJOS, TE AMO Y TE ADORO MI AMOR.</p>
         `,
         image: "imagenes/dia-30.jpg"
     },
