@@ -275,9 +275,14 @@ const surprises = [
     },
     {
         day: 31,
-        title: "Día 31",
+        title: "El año de ambos",
         text: `
-            <p>Aquí va el texto de la sorpresa del día 31.</p>
+            <p>FELIZ AÑO NUEVO, NIÑO DE MI CORAZÓN.</p>
+            <p>Ocupo este último día del calendario para desearte todo lo mejor, así estemos juntos o entre nosotros no pase algo, debes saber que te deseo todo lo bonito de la vida, siempre debes tener en cuenta eso, que mis buenos deseos son para ti. Te deseo un año lindo en donde puedas tener y encontrar cosas que te hagan feliz. Te deseo sonrisas. Te deseo los cielos más bonitos.</p>
+            <p>Deseo que este año nuevo que se avecina, podamos estar juntos, que mañana 1ero o el 2, ya enero 2027, nos veamos y hablemos sobre nosotros, nuestra situación actual y aclaremos todo lo que nos encamine a una relación bonita. No aceptaré que me ahogues más el corazón. Acepto tu amor, eso sí, le abro la puerta de mi cuerpo. Te acepto cada beso, abrazo, caricia, pestañeo, suspiro, toque, roce. Te acepto cada muestra de amor físico, verbal y no verbal que me quieras otorgar.</p>
+            <p>No soy alguien que pueda negarte una conversación, un abrazo, escucharte, no me niego a que me entregues tus palabras. Te quiero a ti debes de tener muy claro que SOLO TE QUIERO A TI. Mis ojos son tuyos. Mi boca te pertenece, mi cuerpo es de tu propiedad. No dejes que la vida me arrastre, ayúdame a volar por ella y entre lo que me tenga preparado. Llévame de la mano, amor. LLévame a lugares que nunca has visitado, hazme sentir amado, has que olvide mi pasado, mis errores, las ocasiones en que me he corrompido.</p>
+            <p>FELIZ AÑO NUEVO, AMOR (QUE AÚN NO ES MÍO) DE MI VIDA.</p>
+            <p>Que este sea un año de dos. De Osva y David, de David y Osva.</p>
         `,
         image: "imagenes/dia-31.jpg"
     }
