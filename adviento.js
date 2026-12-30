@@ -2,7 +2,7 @@
 /* Calendario de Adviento 2026 — zona horaria: Ciudad de México */
 
 const TZ = 'America/Mexico_City';
-const RECIPIENT_KEY = '200909';
+const RECIPIENT_KEY = '200907';
 const CREATOR_KEY = '3333';
 const STORAGE_KEY = 'adviento2026-dias-abiertos';
 
